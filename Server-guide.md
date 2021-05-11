@@ -17,3 +17,5 @@
     - Possible vulnerabilities
         - DDoS
         - Packet sniffing and man-in-the-middle attacks
+
+![](https://raw.githubusercontent.com/jonnyhyman/ResolveCollaboration/main/images/Screen%20Shot%202021-05-09%20at%206.40.03%20PM.png)
